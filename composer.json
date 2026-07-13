@@ -1,0 +1,6 @@
+{
+    "name": "razorpay/railway-checker",
+    "description": "Optimized Razorpay Checker deployable on Railway",
+    "type": "project",
+    "require": {}
+}
